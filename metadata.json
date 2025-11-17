@@ -1,0 +1,5 @@
+{
+  "name": "Nhận xét học bạ TT27-hoàn chỉnh nội dung",
+  "description": "An application to automatically generate student remarks based on Excel data, compliant with Vietnam's Circular 27 (TT27). It features a dual-pane UI for file upload/controls and a preview/editing area. The app validates input data, maps scores to performance levels, and uses a sophisticated template system to generate varied and relevant comments, with an optional AI paraphrasing feature to avoid repetition.",
+  "requestFramePermissions": []
+}
